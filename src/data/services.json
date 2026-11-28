@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Consulta veterinaria",
+    "description": "Revisión general de la salud de la mascota.",
+    "duration": 30,
+    "price": 1400,
+    "category": "Veterinaria",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Baño",
+    "description": "Baño e higiene para perros y gatos.",
+    "duration": 60,
+    "price": 1000,
+    "category": "Peluquería",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Corte de pelo",
+    "description": "Corte de pelo adaptado al tipo de pelaje de la mascota.",
+    "duration": 60,
+    "price": 1200,
+    "category": "Peluquería",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Análisis de sangre",
+    "description": "Extracción y análisis de una muestra de sangre.",
+    "duration": 20,
+    "price": 2000,
+    "category": "Laboratorio",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Vacunación",
+    "description": "Aplicación de vacunas según las necesidades de la mascota.",
+    "duration": 20,
+    "price": 1300,
+    "category": "Veterinaria",
+    "available": false
+  },
+  {
+    "name": "Desparasitación",
+    "description": "Tratamiento para prevenir y eliminar parásitos en la mascota.",
+    "duration": 20,
+    "price": 800,
+    "category": "Veterinaria",
+    "available": true,
+    "id": 6
+  }
+]
